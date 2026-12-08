@@ -27,8 +27,8 @@ I build code-first Python systems where non-deterministic AI models handle reaso
 ### Technical Toolset
 
 * **Languages & Core:** Python (Asyncio, Multiprocessing, Threading)
-* **AI & Orchestration:** Claude Code, OpenAI API, Gemini API, Anthropic Claude, Pydantic v2
-* **Media & Audio:** FFmpeg, OpenCV, OpenAI Whisper, Kokoro TTS, Playwright
+* **AI & Orchestration:** Claude Code, OpenAI API, Gemini API, Anthropic Claude, Local Ollama (GBNF Structured JSON), Pydantic v2
+* **Media & Audio:** Remotion 4.0, FFmpeg, OpenCV, OpenAI Whisper, Kokoro-82M TTS, rembg, Playwright, NumPy/SciPy DSP
 * **State & Storage:** SQLite (WAL Mode), PostgreSQL, JSON Schema Contracts
 * **APIs & Webhooks:** FastAPI, Streamlit, Webhook Handlers, Idempotency Engines
 * **Operations & Tooling:** Git, Structured JSON Logging, Linux, Windows CMD, Bash
@@ -37,9 +37,9 @@ I build code-first Python systems where non-deterministic AI models handle reaso
 
 ### Featured Production Systems (Pinned Repositories)
 
-#### 1. [Asset Orchestrator: Multi-Agent Content Engine](https://github.com/VeetechnologiesNG/asset-orchestrator)
-Enterprise multi-agent engine decoupling creative prompt strategy from deterministic rendering scripts. Features a dedicated Constitution Agent enforcing "Do Not Say / Do Not Show" negative constraints, rigid Pydantic JSON contracts (`brand_style.json`, `content_calendar.json`), and automated QA audit gates.
-* **Stack:** Python, Multi-Agent Architecture, Pydantic, Playwright, FFmpeg
+#### 1. [Asset Orchestrator: 100% White-Label Deterministic Content Production Factory](https://github.com/VeetechnologiesNG/asset-orchestrator)
+Local-first multi-agent content factory enforcing a strict Cognitive vs. Physical Air-Gap across 13 upstream agent skills, a 10-state HITL lifecycle, and 5 offline render engines. Combines Pydantic v2 JSON contracts, a Constitution Agent ("Do Not Say / Do Not Show" guardrails), local Ollama GBNF structured JSON planning, Remotion 4.0 30fps animated UI & 2.5D parallax video rendering, Kokoro-82M TTS + Whisper alignment, NumPy/SciPy DSP BGM synthesis, Pro B2B Quote Cards, Editorial POV Posters, and 3D Spatial Carousels.
+* **Stack:** Python, TypeScript, Remotion 4.0, Ollama (GBNF JSON), Pydantic v2, Playwright, OpenCV, Kokoro-82M, Whisper, FFmpeg
 
 #### 2. [Throne and Dust: Autonomous Documentary Pipeline](https://github.com/VeetechnologiesNG/throne-and-dust-pipeline)
 End-to-end autonomous video rendering engine converting research topics into broadcast-grade 10 to 15 minute historical documentaries with zero manual editing. Coordinates script analysis, neural voiceover synthesis, sub-millisecond Whisper subtitle alignment, OpenCV 2.5D motion, and FFmpeg assembly with atomic state resumption.
